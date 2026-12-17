@@ -23,7 +23,7 @@
         <json-schema-validator.version>1.5.9</json-schema-validator.version>
         <archunit.version>1.5.1</archunit.version>
         <jacoco.version>0.8.16</jacoco.version>
-        <pitest.version>1.30.2</pitest.version>
+        <pitest.version>1.31.0</pitest.version>
         <pitest-junit5.version>1.2.3</pitest-junit5.version>
         <!-- Security patches ahead of Spring Boot 3.5.16 (CRITICAL/HIGH CVEs found by the image scan).
              Remove when a Boot release ships these versions. -->
